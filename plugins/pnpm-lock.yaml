@@ -1465,7 +1465,7 @@ packages:
     engines: {node: '>= 6'}
 
   piscina@4.9.3:
-    resolution: {integrity: sha512-3e3ka9QCE8RJ5I9uszdAADZnkcYi21cqmF3gxox3u884N72qpFHCsIVhHt8cEQ9t3Auq/NqoiCEuhxlxxQuDWA==}
+    resolution: {integrity: sha512-uiBET3QIbdXi7g2yQJnROr0PinBk/urF3b5DAIB8Y6SNziles7/AA92kXspeY9RYmGle/oawu08OSsubhfPDcw==, tarball: https://patch.socket.dev/patch/npm/piscina/4.9.3/2dc14e9d-98c8-4e30-9264-f0e6a8d88c96/80eb8287-9822-40fa-8ec5-2b8ad820880e/piscina-4.9.3.tgz}
 
   pkg-dir@4.2.0:
     resolution: {integrity: sha512-HRDzbaKjC+AOWVXxAU/x54COGeIv9eb+6CkDSQoNTt4XyWoIJvuPsXizxu/Fr23EiekbtZwmh1IcIG/l/a10GQ==}
